@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Saku",
+    "slug": "saku-finance-notes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["android", "web"],
+    "web": {
+      "bundler": "metro"
+    },
+    "android": {
+      "package": "com.saku.financenotes"
+    }
+  }
+}
